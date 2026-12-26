@@ -5,7 +5,7 @@ from kivymd.uix.button import MDRaisedButton
 from kivymd.uix.textfield import MDTextField
 from kivymd.uix.card import MDCard
 from kivy.uix.scrollview import ScrollView
-
+ 
 
 class MotumaSocialApp(MDApp):
 
