@@ -1,8 +1,8 @@
 
 [app]
 
-title = Motuma Learning
-package.name = motumalearning
+title = My Android App
+package.name = myapp
 package.domain = org.motuma
 
 source.dir = .
@@ -10,16 +10,16 @@ source.include_exts = py,png,jpg,kv,atlas
 
 version = 1.0
 
-requirements = python3,kivy==2.3.1,kivymd==1.2.0
+requirements=python3,kivy,kivymd
 
 orientation = portrait
 fullscreen = 0
 
 android.permissions = INTERNET
 android.api = 35
-android.minapi = 23
+android.minapi = 21
 android.accept_sdk_license = True
-
+android.build_tools_version = 35.0.0
 [buildozer]
 
 log_level = 2
